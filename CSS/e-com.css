@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+.bg--white {
+  background-color: #FFFFFF;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.container {
+  width: 1170px;
+  margin: auto;
+}
+.container--fluid {
+  width: 100%;
+}
+
+.header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.main-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 16px;
+}
+.main-menu__nav ul {
+  display: flex;
+  gap: 48px;
+}
+.main-menu__nav ul li {
+  list-style: none;
+}
+.main-menu__nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  opacity: 100%;
+  /* underline on focus/active for accessibility */
+}
+.main-menu__nav ul li a:focus, .main-menu__nav ul li a:active {
+  text-decoration: underline;
+  outline: none;
+}
+.main-menu__last-sec {
+  display: flex;
+  gap: 24px;
+}
+.main-menu__last-sec__input__items {
+  display: flex;
+  gap: 34px;
+  background-color: #FAFAFA;
+  padding: 0px 12px 0px 20px;
+  border-radius: 4px;
+}
+.main-menu__last-sec__input p {
+  opacity: 50%;
+  font-size: 12px;
+}
+.main-menu__last-sec__icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+}
+.main-menu__last-sec__icons__userlink {
+  font-size: 32px;
+  color: red;
+}/*# sourceMappingURL=e-com.css.map */

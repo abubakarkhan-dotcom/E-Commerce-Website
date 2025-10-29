@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+$BG: #FFFFFF;
+$black : #000000;
+$button1 : #DB4444;
+$text : #FAFAFA;
+
+.bg {
+    &--white {
+        background-color: $BG;
+    }
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.container {
+    width: 1170px;
+    margin: auto;
+
+    &--fluid {
+        width: 100%;
+    }
+}
+
+.header{
+    border-bottom: 1px solid rgba($black, 0.3);
+}
+.main-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 16px;
+
+    &__nav {
+
+        ul {
+            display: flex;
+            gap: 48px;
+
+            li {
+                list-style: none;
+                
+                a {
+                    text-decoration: none;
+                    color: $black;
+                    opacity: 100%;
+
+                    /* underline on focus/active for accessibility */
+                    &:focus,
+                    &:active {
+                        text-decoration: underline;
+                        outline: none;
+                    }
+                }
+            }
+        }
+    }
+
+    &__last-sec {
+        display: flex;
+        gap: 24px;
+
+        &__input {
+            &__items{
+                display: flex;
+            gap: 34px;
+            background-color: $text;
+            padding: 0px 12px 0px 20px;
+            border-radius: 4px;
+
+            }
+           
+
+            p{
+                opacity: 50%;
+                font-size: 12px;
+
+            }
+        }
+
+        &__icons {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            justify-content: center;
+
+           &__userlink{
+              font-size: 32px;
+              color: red;
+           }
+        }
+    }
+}
